@@ -62,6 +62,7 @@ persistent agent memory across sessions.
 ## MCP servers for blockchain
 
 - [zcash-mcp](https://www.npmjs.com/package/@frontiercompute/zcash-mcp) 22 tools for Zcash.  blockchain queries, memo decoding, attestation verification.  2,480 downloads/month.
+- [twzrd-agent-intel](https://intel.twzrd.xyz) Solana trust scoring MCP for AI agent wallets.  tools: score_agent, preflight_check, get_trust_receipt.  scores wallet reputation and x402 payment readiness before agent-to-agent transactions.  streamable-http: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}`
 
 ## contributing
 
