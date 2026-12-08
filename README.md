@@ -62,6 +62,7 @@ persistent agent memory across sessions.
 ## MCP servers for blockchain
 
 - [zcash-mcp](https://www.npmjs.com/package/@frontiercompute/zcash-mcp) 22 tools for Zcash.  blockchain queries, memo decoding, attestation verification.  2,480 downloads/month.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) — non-drainable prepaid agent spending wallet (Ed25519 signed, zero crypto-withdrawal endpoints) with keyless Docs MCP (`https://imbawallet.com/mcp/docs`) and Spend MCP (`https://imbawallet.com/mcp/spend`) for virtual Visa/Mastercard cards, 150+ country travel eSIMs, ~20,000 gift cards, and KYT address risk checks.
 
 ## contributing
 
