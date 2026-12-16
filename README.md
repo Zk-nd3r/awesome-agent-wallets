@@ -28,6 +28,7 @@ any agent that holds real capital needs all five.  if it is missing one, it is n
 | [fireblocks](https://fireblocks.com) | yes (MPC) | yes (policy engine) | partial (audit log) | no | yes | no |
 | [human.tech WaaP](https://human.tech) | partial (2PC-MPC) | partial (Sui Move) | no | no | partial | no |
 | [aeon protocol](https://aeon.xyz) | partial (Ika MPC) | partial | no | no | partial | no |
+| [openfort agent wallets](https://www.openfort.io/solutions/ai-agents) | partial (TEE / OpenSigner) | partial (policy engine + session keys) | no | no | yes | no |
 
 ## threshold signing
 
